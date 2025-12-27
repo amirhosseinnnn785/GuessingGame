@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="20dp"
+    android:background="#FFF3E0">
+
+    <TextView
+        android:id="@+id/tvHint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="حدس بزن: نام پیامبر اسلام (ص) - ۴ حرف"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#D81B60"
+        android:layout_marginTop="40dp"
+        android:layout_marginBottom="40dp"/>
+
+    <TextView
+        android:id="@+id/tvWord"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="_ _ _ _"
+        android:textSize="56sp"
+        android:letterSpacing="0.5"
+        android:textColor="#8E24AA"
+        android:layout_marginBottom="60dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="6"
+            android:padding="10dp">
+
+            <!-- همه دکمه‌ها با استایل سفارشی -->
+            <Button android:id="@+id/btn_alef"   android:text="ا" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_be"     android:text="ب" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_pe"     android:text="پ" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_te"     android:text="ت" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_se"     android:text="ث" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_jim"    android:text="ج" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+
+            <Button android:id="@+id/btn_che"    android:text="چ" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_he"     android:text="ح" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_khe"    android:text="خ" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_dal"    android:text="د" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_zal"    android:text="ذ" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_re"     android:text="ر" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+
+            <Button android:id="@+id/btn_ze"     android:text="ز" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_zhe"    android:text="ژ" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_sin"    android:text="س" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_shin"   android:text="ش" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_sad"    android:text="ص" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_zad"    android:text="ض" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+
+            <Button android:id="@+id/btn_ta"     android:text="ط" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_za"     android:text="ظ" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_ayn"    android:text="ع" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_gheyn"  android:text="غ" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_fe"     android:text="ف" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_qaf"    android:text="ق" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+
+            <Button android:id="@+id/btn_kaf"    android:text="ک" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_gaf"    android:text="گ" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_lam"    android:text="ل" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_mim"    android:text="م" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_noon"   android:text="ن" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_vav"    android:text="و" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+
+            <Button android:id="@+id/btn_hee"    android:text="ه" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+            <Button android:id="@+id/btn_ye"     android:text="ی" style="@style/KeyboardButton" android:layout_width="0dp" android:layout_height="70dp" android:layout_columnWeight="1" android:layout_margin="6dp"/>
+
+        </GridLayout>
+    </ScrollView>
+
+</LinearLayout>
